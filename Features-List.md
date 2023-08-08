@@ -24,12 +24,11 @@ Skills Swap is a platform where users can find freelancers to complete tasks for
 - Users can delete skill listings they no longer want to offer.
 
 ### Service Requests
-
 - Users can view service requests posted by others, specifying the skills they need.
 - Users can create new service requests, detailing the required skill, description, and budget.
 - Users can update and manage their own service requests.
 - Users can accept or decline service requests from other users.
-
+-Users that send a request can also delete there request if no longer needed.
 ### Reviews and Ratings
 
 - Users can view reviews and ratings for other users based on past transactions.
