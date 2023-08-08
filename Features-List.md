@@ -18,7 +18,7 @@ Skills Swap is a platform where users can find freelancers to complete tasks for
 
 ### Skills
 
-- Users can browse and search for skills listed on the platform.
+- Users can browse for skills listed on the platform.
 - Users can create new listings for the skills they offer, including a name, description, and price.
 - Users can update their existing skill listings.
 - Users can delete skill listings they no longer want to offer.
