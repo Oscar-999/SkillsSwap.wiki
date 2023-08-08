@@ -58,6 +58,7 @@
 * As a logged-in user, I can create new service requests, detailing the required skill, description, and budget.
 * As a logged-in user, I can update and manage my own service requests.
 * As a logged-in user, I can accept or decline service requests from other users.
+* As a logged-in user, I can delete a request if it is no longer needed
 
 ## Reviews and Ratings
 
