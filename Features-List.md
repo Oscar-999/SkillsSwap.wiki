@@ -1,6 +1,6 @@
 # Freelance Website - Skills Swap
 
-Skills Swap is a platform where users can find freelancers to complete tasks for them. This README provides an overview of the features available in the MVP (Minimum Viable Product) version and potential stretch features for further enhancement.
+Skills Swap is a platform where users can find freelancers to complete tasks for them or request a service to be completed. This README provides an overview of the features available in the MVP (Minimum Viable Product) version and potential stretch features for further enhancement.
 
 ## MVP Features
 
