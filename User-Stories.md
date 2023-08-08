@@ -47,7 +47,7 @@
 
 ## Skills
 
-* As a logged-in user, I can browse and search for skills listed on the platform.
+* As a logged-in user, I can browse  for skills listed on the platform.
 * As a logged-in user, I can create new skill listings for the skills I offer, including a name, description, and price.
 * As a logged-in user, I can update my existing skill listings.
 * As a logged-in user, I can delete skill listings I no longer want to offer.
